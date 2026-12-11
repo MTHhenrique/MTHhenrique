@@ -19,8 +19,8 @@ Estudante de programação com foco em **Python**, construindo minha base para a
 ## 📊 Estatísticas do GitHub
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MTHhenrique&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MTHhenrique&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="170" src="https://raw.githubusercontent.com/MTHhenrique/MTHhenrique/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Detalhes do perfil" />
+  <img height="170" src="https://raw.githubusercontent.com/MTHhenrique/MTHhenrique/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas" />
 </p>
 
 ---
