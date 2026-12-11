@@ -19,8 +19,8 @@ Estudante de programação com foco em **Python**, construindo minha base para a
 ## 📊 Estatísticas do GitHub
 
 <p>
-  <img height="170" src="https://raw.githubusercontent.com/MTHhenrique/MTHhenrique/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Detalhes do perfil" />
-  <img height="170" src="https://raw.githubusercontent.com/MTHhenrique/MTHhenrique/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas" />
+  <img width="48%" src="https://raw.githubusercontent.com/MTHhenrique/MTHhenrique/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas" />
+  <img width="48%" src="https://raw.githubusercontent.com/MTHhenrique/MTHhenrique/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas" />
 </p>
 
 ---
