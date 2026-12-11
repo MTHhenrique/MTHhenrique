@@ -8,7 +8,7 @@ Estudante de **Engenharia de Software**, apaixonado por transformar lógica em c
 - 🗄️ Estudando SQL com MySQL para complementar minha base
 - 🔧 Conhecimentos básicos de Git e GitHub
 - 🧪 Interesse em ciência, matemática e tecnologia
-- 🎯 Objetivo: carreira em Engenharia de Software
+- 🎯 Objetivo: construir uma carreira como desenvolvedor de software
 
 ## 🛠️ Tecnologias e ferramentas
 
