@@ -1,6 +1,6 @@
 # Olá, eu sou Matheus Henrique 🧑‍💻
 
-Estudante de **Engenharia de Software**, apaixonado por transformar lógica em código. *Python* é minha principal ferramenta.
+Estudante de **Engenharia de Software**, apaixonado por transformar lógica em código.
 
 ## 🚀 Sobre mim
 
